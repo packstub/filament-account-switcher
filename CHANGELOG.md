@@ -2,7 +2,7 @@
 
 All notable changes to `packstub/filament-account-switcher` are documented here.
 
-## Unreleased
+## 4.4.1 — 2026-12-09
 
 - `composer.json`'s homepage points at the package's page on packstub.dev
 
